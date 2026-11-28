@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T12:44:41.976769Z",
+  "updated_at": "2026-11-28T20:46:19.665302Z",
   "total_channels": 5,
   "live_now": 0,
   "repo": "twixoffltdco/livestream-aggregator",
@@ -15,7 +15,7 @@
       "title": "",
       "viewer_count": null,
       "thumbnail": "",
-      "checked_at": "2026-11-28T12:44:39.384450Z",
+      "checked_at": "2026-11-28T20:45:55.400401Z",
       "error": "empty info"
     },
     {
@@ -29,7 +29,7 @@
       "title": "",
       "viewer_count": null,
       "thumbnail": "",
-      "checked_at": "2026-11-28T12:44:39.385217Z",
+      "checked_at": "2026-11-28T20:45:55.401063Z",
       "error": "empty info"
     },
     {
@@ -43,7 +43,7 @@
       "title": "",
       "viewer_count": null,
       "thumbnail": "",
-      "checked_at": "2026-11-28T12:44:39.385573Z",
+      "checked_at": "2026-11-28T20:45:55.401361Z",
       "error": "empty info"
     },
     {
@@ -57,7 +57,7 @@
       "title": "",
       "viewer_count": null,
       "thumbnail": "",
-      "checked_at": "2026-11-28T12:44:39.384828Z",
+      "checked_at": "2026-11-28T20:45:55.400727Z",
       "error": "empty info"
     },
     {
@@ -71,7 +71,7 @@
       "title": "",
       "viewer_count": null,
       "thumbnail": "",
-      "checked_at": "2026-11-28T12:44:39.383938Z",
+      "checked_at": "2026-11-28T20:45:55.400014Z",
       "error": "empty info"
     }
   ]
